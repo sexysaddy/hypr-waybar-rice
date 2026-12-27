@@ -1,2 +1,10 @@
 hyprland/.config/hypr/hyprwalk/
 hyprwalk/
+*.bak*
+*.save
+*.zip
+*.AppImage
+*.so
+*.so.new
+hyprland/.config/hypr/HyprAudioBorder-*/
+hyprland/.config/hypr/HyprCursorFX-*/
