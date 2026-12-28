@@ -5,3 +5,4 @@ sudo pacman -S --needed rofi kitty freetype2 zsh git hyprlock hyprpaper waybar t
 + Serein - Rust Discord
 + yamusicrs - Rust YaMusic
 + MotlySCL - Rust SC 
++ PsySonic - Navidrome Linux client
